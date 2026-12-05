@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name: RITHINKA R** | | **Reg. No.: 26019415** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:04.12.2026** | | **Batch / Section: 26ODJ153** | |
 
 ---
 
@@ -47,7 +47,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="1600" height="1600" alt="BEEE 6 1" src="https://github.com/user-attachments/assets/63507e0c-7b92-45a8-a82a-cb1d3cc1a1dc" />
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,13 +57,14 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="1600" height="891" alt="BEEE 6,3" src="https://github.com/user-attachments/assets/f136e3a8-d6a4-413e-ac73-92961ea9c3ed" />
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="1517" height="1077" alt="BEEE 6 4" src="https://github.com/user-attachments/assets/18eb3193-ae12-400b-90af-e0d3307bcd23" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
@@ -71,35 +72,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 **Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
 
-### A. Positive displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
-
-### B. Negative displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+<img width="1505" height="782" alt="BEEE 6 2" src="https://github.com/user-attachments/assets/2a8fa811-5cf7-4647-9083-2f89fafc5438" />
 
 ## FORMULA
 
